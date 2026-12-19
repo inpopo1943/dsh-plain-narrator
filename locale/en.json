@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Plain-language work narration",
+    "description": "Plain-language work narration for non-specialists: asks the assistant to explain in plain Simplified Chinese, in visible conversation text, what it is doing, why, and what comes next. Works automatically once enabled; if it starts a tool call without narrating, it gets one gentle reminder. Adds no model calls, no network access, and no file changes, and never exposes private chain-of-thought."
+  }
+}
