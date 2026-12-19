@@ -1,0 +1,6 @@
+# 白话工作解说：往每个智能体的系统提示词里加一段高优先级的“说人话”要求。
+- insert:
+    - id: plain-narrator
+      name: '@local/dsh-plain-narrator'
+      config:
+        label: '白话进度'
